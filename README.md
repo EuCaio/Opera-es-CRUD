@@ -1,6 +1,4 @@
-
-
-Esde código é um exemplo de como realizar operações CRUD (Create, Read, Update e Delete) em um banco de dados MongoDB.
+Esse código é um exemplo de como realizar operações CRUD (Create, Read, Update e Delete) em um banco de dados MongoDB.
 
 FOI UTILIZADO
 
